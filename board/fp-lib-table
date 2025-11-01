@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Pot Library")(type "KiCad")(uri "${KIPRJMOD}/../Pot Library.pretty")(options "")(descr ""))
+)
